@@ -2,8 +2,8 @@ import { useEffect, useMemo, useState } from 'react'
 import { answersMatch } from './answers'
 import { AnswerForm } from './components/AnswerForm'
 import { ClueView } from './components/ClueView'
-import { packIds, packSize } from './data/catalog'
-import { emptySession, GAMES, gameName, isProgressive, pointsForRound, ROUND_CHOICES, shuffle, sideLabel } from './games'
+import { packIds } from './data/catalog'
+import { emptySession, GAMES, gameName, isProgressive, pointsForRound, shuffle, sideLabel } from './games'
 import { answerFor, hintFor, pictureItem, totalSteps } from './lookup'
 import { clearSession, loadSession, saveSession } from './session'
 import type { GameId, Session, Side } from './types'
@@ -32,12 +32,12 @@ export default function App() {
 
   const itemId = session.deck[session.roundIndex]
   const steps = session.gameId && itemId
-    ? totalSteps(session.gameId, itemId, session.pictureReveal === 'bits')
+    ? totalSteps(session.gameId, itemId)
     : 1
   const worth = session.gameId
-    ? pointsForRound(session.gameId, session.pictureReveal, session.stepsShown, steps)
+    ? pointsForRound(session.gameId, session.stepsShown, steps)
     : 1
-  const progressive = session.gameId ? isProgressive(session.gameId, session.pictureReveal) : false
+  const progressive = session.gameId ? isProgressive(session.gameId) : false
   const canAdvance = progressive && session.phase === 'clue' && session.stepsShown < steps
 
   const scoreLine = useMemo(() => {
@@ -68,14 +68,14 @@ export default function App() {
       ...emptySession(),
       screen: 'setup',
       gameId,
-      rounds: Math.min(5, packSize(gameId)),
+      rounds: 0,
     })
   }
 
   function startGame() {
     if (!session.gameId) return
     clearGuess()
-    const ids = shuffle(packIds(session.gameId)).slice(0, session.rounds)
+    const ids = shuffle(packIds(session.gameId))
     setSession({
       ...session,
       screen: 'play',
@@ -120,15 +120,31 @@ export default function App() {
     advanceRound(false)
   }
 
+  function finishGame() {
+    clearGuess()
+    setSession((current) => ({ ...current, screen: 'results' }))
+  }
+
   function advanceRound(keepAward: boolean) {
     clearGuess()
     setSession((current) => {
+      if (!current.gameId) return current
+      let deck = current.deck
       const nextIndex = current.roundIndex + 1
-      const finished = nextIndex >= current.deck.length
+      if (nextIndex >= deck.length) {
+        const more = shuffle(packIds(current.gameId))
+        if (more.length > 1 && more[0] === deck[deck.length - 1]) {
+          const swap = more[0]
+          more[0] = more[1]
+          more[1] = swap
+        }
+        deck = [...deck, ...more]
+      }
       return {
         ...current,
-        screen: finished ? 'results' : 'play',
-        roundIndex: finished ? current.roundIndex : nextIndex,
+        screen: 'play',
+        deck,
+        roundIndex: nextIndex,
         stepsShown: 1,
         hintShown: false,
         phase: 'clue',
@@ -166,7 +182,6 @@ export default function App() {
   }
 
   if (session.screen === 'setup' && session.gameId) {
-    const maxRounds = packSize(session.gameId)
     return (
       <main className="app narrow">
         <button className="text-btn" type="button" onClick={goHome}>Back</button>
@@ -185,23 +200,9 @@ export default function App() {
             </div>
           )}
         </section>
-        <section className="panel">
-          <h2>Rounds</h2>
-          <div className="choice-row">
-            {ROUND_CHOICES.filter((count) => count <= maxRounds).map((count) => (
-              <button key={count} type="button" className={session.rounds === count ? 'choice on' : 'choice'} onClick={() => update({ rounds: count })}>{count}</button>
-            ))}
-          </div>
-        </section>
+        <p className="note">Clues keep coming. Tap End when you want the score.</p>
         {session.gameId === 'picture-clues' && (
-          <section className="panel">
-            <h2>How should the picture appear?</h2>
-            <div className="choice-row">
-              <button type="button" className={session.pictureReveal === 'bits' ? 'choice on' : 'choice'} data-testid="reveal-bits" onClick={() => update({ pictureReveal: 'bits' })}>Bit by bit</button>
-              <button type="button" className={session.pictureReveal === 'whole' ? 'choice on' : 'choice'} data-testid="reveal-whole" onClick={() => update({ pictureReveal: 'whole' })}>Whole picture</button>
-            </div>
-            <p className="note">Categories are mixed. The next picture is dealt at random.</p>
-          </section>
+          <p className="note">Each picture clue is shown whole. Categories are mixed, and the next picture is dealt at random.</p>
         )}
         <button className="primary" type="button" data-testid="start-game" onClick={startGame}>Start</button>
       </main>
@@ -241,10 +242,10 @@ export default function App() {
   return (
     <main className="app play">
       <header className="play-top">
-        <button className="text-btn" type="button" onClick={goHome}>End</button>
+        <button className="text-btn" type="button" onClick={finishGame}>End</button>
         <div>
           <p className="kicker">{gameName(session.gameId)}</p>
-          <p>Round {session.roundIndex + 1} of {session.deck.length}</p>
+          <p>Clue {session.roundIndex + 1}</p>
         </div>
         <p className="score" data-testid="score-line">{scoreLine}</p>
       </header>
@@ -292,11 +293,8 @@ export default function App() {
           <>
             {canAdvance && (
               <button type="button" data-testid="btn-next-clue" onClick={() => update({ stepsShown: session.stepsShown + 1 })}>
-                {session.gameId === 'picture-clues' ? 'Next bit' : session.gameId === 'dumb-charades' ? 'Next still' : 'Next clue'}
+                {session.gameId === 'dumb-charades' ? 'Next still' : 'Next clue'}
               </button>
-            )}
-            {session.gameId === 'picture-clues' && session.pictureReveal === 'bits' && session.stepsShown < steps && (
-              <button type="button" data-testid="btn-show-whole" onClick={() => update({ stepsShown: steps })}>Show whole picture</button>
             )}
             <button type="button" data-testid="btn-hint" onClick={() => update({ hintShown: true })} disabled={session.hintShown}>Hint</button>
             <button type="button" data-testid="btn-reveal" onClick={reveal}>Show answer</button>
@@ -304,7 +302,7 @@ export default function App() {
           </>
         ) : (
           <button type="button" className="primary" data-testid="btn-next-round" onClick={() => advanceRound(true)}>
-            {session.roundIndex + 1 >= session.deck.length ? 'See results' : 'Next round'}
+            Next clue
           </button>
         )}
       </footer>

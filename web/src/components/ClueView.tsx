@@ -84,14 +84,10 @@ export function ClueView({ session, itemId }: Props) {
 
   const item = pictureItem(itemId)
   if (!item) return null
-  const bits = session.pictureReveal === 'whole' ? item.bitCount : session.stepsShown
   return (
     <div className="clue-card picture-card">
-      <p className="eyebrow">
-        Picture clue
-        {session.pictureReveal === 'bits' ? ` · bit ${session.stepsShown} of ${item.bitCount}` : ''}
-      </p>
-      <PictureBoard id={item.id} bitsShown={bits} />
+      <p className="eyebrow">Picture clue</p>
+      <PictureBoard id={item.id} bitsShown={item.parts.length} />
     </div>
   )
 }

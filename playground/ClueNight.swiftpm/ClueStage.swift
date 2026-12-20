@@ -46,9 +46,8 @@ struct ClueStage: View {
                 }
             case .pictureClues:
                 if let item = PackLoader.pictures.first(where: { $0.id == itemID }) {
-                    let bits = session.pictureReveal == .whole ? item.bitCount : session.stepsShown
-                    eyebrow(session.pictureReveal == .bits ? "Picture clue · bit \(session.stepsShown) of \(item.bitCount)" : "Picture clue")
-                    PictureBoard(id: item.id, bitsShown: bits)
+                    eyebrow("Picture clue")
+                    PictureBoard(id: item.id, bitsShown: item.parts.count)
                 }
             }
         }

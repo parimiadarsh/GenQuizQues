@@ -28,12 +28,12 @@ final class GameStore: ObservableObject {
 
     var totalSteps: Int {
         guard let game = session.gameID, let itemID else { return 1 }
-        return PackLoader.totalSteps(game: game, id: itemID, pictureBits: session.pictureReveal == .bits)
+        return PackLoader.totalSteps(game: game, id: itemID)
     }
 
     var worth: Int {
         guard let game = session.gameID else { return 1 }
-        return points(game: game, reveal: session.pictureReveal, shown: session.stepsShown, total: totalSteps)
+        return points(game: game, shown: session.stepsShown, total: totalSteps)
     }
 
     var canAdvance: Bool {
@@ -45,13 +45,12 @@ final class GameStore: ObservableObject {
         var next = Session()
         next.screen = .setup
         next.gameID = game
-        next.rounds = min(5, PackLoader.ids(for: game).count)
         session = next
     }
 
     func startGame() {
         guard let game = session.gameID else { return }
-        let ids = Array(PackLoader.ids(for: game).shuffled().prefix(session.rounds))
+        let ids = PackLoader.ids(for: game).shuffled()
         session.screen = .play
         session.deck = ids
         session.roundIndex = 0
@@ -93,6 +92,10 @@ final class GameStore: ObservableObject {
         advance(keepAward: true)
     }
 
+    func finishGame() {
+        session.screen = .results
+    }
+
     func goHome() {
         session = Session()
         UserDefaults.standard.removeObject(forKey: key)
@@ -107,13 +110,17 @@ final class GameStore: ObservableObject {
     }
 
     private func advance(keepAward: Bool) {
+        guard let game = session.gameID else { return }
         let nextIndex = session.roundIndex + 1
         if nextIndex >= session.deck.count {
-            session.screen = .results
-        } else {
-            session.roundIndex = nextIndex
-            session.screen = .play
+            var more = PackLoader.ids(for: game).shuffled()
+            if more.count > 1, more[0] == session.deck.last {
+                more.swapAt(0, 1)
+            }
+            session.deck.append(contentsOf: more)
         }
+        session.roundIndex = nextIndex
+        session.screen = .play
         session.stepsShown = 1
         session.hintShown = false
         session.phase = .clue
@@ -127,13 +134,11 @@ final class GameStore: ObservableObject {
     }
 
     private func isProgressive(_ game: GameID) -> Bool {
-        if game == .pictureClues { return session.pictureReveal == .bits }
-        return game == .whoAmI || game == .twentyQuestions || game == .dumbCharades
+        game == .whoAmI || game == .twentyQuestions || game == .dumbCharades
     }
 
-    private func points(game: GameID, reveal: PictureReveal, shown: Int, total: Int) -> Int {
-        let progressive = game == .pictureClues ? reveal == .bits : (game == .whoAmI || game == .twentyQuestions || game == .dumbCharades)
-        if !progressive { return 1 }
+    private func points(game: GameID, shown: Int, total: Int) -> Int {
+        if !isProgressive(game) { return 1 }
         let safeShown = max(1, shown)
         let safeTotal = max(1, total)
         if safeTotal <= 3 { return max(1, safeTotal - safeShown + 1) }

@@ -31,7 +31,7 @@ enum GameID: String, Codable, CaseIterable, Identifiable {
         case .wordClues: return "A cryptic line or a blank. Find the hidden word."
         case .twentyQuestions: return "Short clues, one after another. Guess whenever you like."
         case .dumbCharades: return "Three stills, each clearer than the last. Song or movie."
-        case .pictureClues: return "A rebus. Read the bits together. Categories stay shuffled."
+        case .pictureClues: return "A rebus. Read the whole picture. Categories stay shuffled."
         }
     }
 }

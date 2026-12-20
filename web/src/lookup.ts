@@ -1,11 +1,10 @@
 import { CHARADES, PICTURES, RIDDLES, TRIVIA, TWENTY, WHO_AM_I, WORD_CLUES } from './data/catalog'
 import type { CharadeItem, GameId, PictureItem, RiddleItem, TriviaItem, TwentyItem, WhoAmIItem, WordClueItem } from './types'
 
-export function totalSteps(gameId: GameId, itemId: string, pictureBits: boolean): number {
+export function totalSteps(gameId: GameId, itemId: string): number {
   if (gameId === 'who-am-i') return WHO_AM_I.find((item) => item.id === itemId)?.clues.length ?? 1
   if (gameId === 'twenty-questions') return TWENTY.find((item) => item.id === itemId)?.clues.length ?? 1
   if (gameId === 'dumb-charades') return 3
-  if (gameId === 'picture-clues' && pictureBits) return PICTURES.find((item) => item.id === itemId)?.bitCount ?? 1
   return 1
 }
 

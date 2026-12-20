@@ -45,20 +45,18 @@ enum PackLoader {
         }
     }
 
-    static func totalSteps(game: GameID, id: String, pictureBits: Bool) -> Int {
+    static func totalSteps(game: GameID, id: String) -> Int {
         switch game {
         case .whoAmI: return whoAmI.first { $0.id == id }?.clues.count ?? 1
         case .twentyQuestions: return twenty.first { $0.id == id }?.clues.count ?? 1
         case .dumbCharades: return 3
-        case .pictureClues: return pictureBits ? (pictures.first { $0.id == id }?.bitCount ?? 1) : 1
         default: return 1
         }
     }
 
     private static func load<T: Decodable>(_ name: String) -> [T] {
-        let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "Content")
-            ?? Bundle.main.url(forResource: name, withExtension: "json")
-        guard let url, let data = try? Data(contentsOf: url) else { return [] }
+        guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
+              let data = try? Data(contentsOf: url) else { return [] }
         return (try? JSONDecoder().decode([T].self, from: data)) ?? []
     }
 }

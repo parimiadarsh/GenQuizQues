@@ -87,25 +87,11 @@ struct SetupView: View {
                     }
                 }
 
-                panel("Rounds") {
-                    HStack {
-                        ForEach([5, 8, 10], id: \.self) { count in
-                            if count <= PackLoader.ids(for: store.session.gameID ?? .trivia).count {
-                                choice("\(count)", on: store.session.rounds == count) { store.session.rounds = count }
-                            }
-                        }
-                    }
-                }
-
+                Text("Clues keep coming. Tap End when you want the score.")
+                    .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.81))
                 if store.session.gameID == .pictureClues {
-                    panel("How should the picture appear?") {
-                        HStack {
-                            choice("Bit by bit", on: store.session.pictureReveal == .bits) { store.session.pictureReveal = .bits }
-                            choice("Whole picture", on: store.session.pictureReveal == .whole) { store.session.pictureReveal = .whole }
-                        }
-                        Text("Categories are mixed. The next picture is dealt at random.")
-                            .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.81))
-                    }
+                    Text("Each picture clue is shown whole. Categories are mixed, and the next picture is dealt at random.")
+                        .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.81))
                 }
 
                 Button("Start") { store.startGame() }

@@ -17,13 +17,13 @@
 		00000000000000000000006A /* PackLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* PackLoader.swift */; };
 		00000000000000000000006B /* PictureBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* PictureBoard.swift */; };
 		00000000000000000000006C /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000112 /* PlayView.swift */; };
-		00000000000000000000006D /* Content/charades.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000113 /* Content/charades.json */; };
-		00000000000000000000006E /* Content/pictures.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000114 /* Content/pictures.json */; };
-		00000000000000000000006F /* Content/riddles.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000115 /* Content/riddles.json */; };
-		000000000000000000000070 /* Content/trivia.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000116 /* Content/trivia.json */; };
-		000000000000000000000071 /* Content/twenty.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000117 /* Content/twenty.json */; };
-		000000000000000000000072 /* Content/whoAmI.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000118 /* Content/whoAmI.json */; };
-		000000000000000000000073 /* Content/wordClues.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000119 /* Content/wordClues.json */; };
+		00000000000000000000006D /* packs/charades.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000113 /* packs/charades.json */; };
+		00000000000000000000006E /* packs/pictures.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000114 /* packs/pictures.json */; };
+		00000000000000000000006F /* packs/riddles.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000115 /* packs/riddles.json */; };
+		000000000000000000000070 /* packs/trivia.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000116 /* packs/trivia.json */; };
+		000000000000000000000071 /* packs/twenty.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000117 /* packs/twenty.json */; };
+		000000000000000000000072 /* packs/whoAmI.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000118 /* packs/whoAmI.json */; };
+		000000000000000000000073 /* packs/wordClues.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000119 /* packs/wordClues.json */; };
 		000000000000000000000074 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011A /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
@@ -40,13 +40,13 @@
 		000000000000000000000110 /* PackLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackLoader.swift; sourceTree = "<group>"; };
 		000000000000000000000111 /* PictureBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureBoard.swift; sourceTree = "<group>"; };
 		000000000000000000000112 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
-		000000000000000000000113 /* charades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/charades.json; sourceTree = "<group>"; };
-		000000000000000000000114 /* pictures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/pictures.json; sourceTree = "<group>"; };
-		000000000000000000000115 /* riddles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/riddles.json; sourceTree = "<group>"; };
-		000000000000000000000116 /* trivia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/trivia.json; sourceTree = "<group>"; };
-		000000000000000000000117 /* twenty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/twenty.json; sourceTree = "<group>"; };
-		000000000000000000000118 /* whoAmI.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/whoAmI.json; sourceTree = "<group>"; };
-		000000000000000000000119 /* wordClues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/wordClues.json; sourceTree = "<group>"; };
+		000000000000000000000113 /* charades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/charades.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000114 /* pictures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/pictures.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000115 /* riddles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/riddles.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000116 /* trivia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/trivia.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000117 /* twenty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/twenty.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000118 /* whoAmI.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/whoAmI.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000119 /* wordClues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/wordClues.json; sourceTree = SOURCE_ROOT; };
 		00000000000000000000011A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -117,13 +117,13 @@
 
 /* Begin PBXResourcesBuildPhase section */
 		000000000000000000000203 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
-				00000000000000000000006D /* Content/charades.json in Resources */,
-				00000000000000000000006E /* Content/pictures.json in Resources */,
-				00000000000000000000006F /* Content/riddles.json in Resources */,
-				000000000000000000000070 /* Content/trivia.json in Resources */,
-				000000000000000000000071 /* Content/twenty.json in Resources */,
-				000000000000000000000072 /* Content/whoAmI.json in Resources */,
-				000000000000000000000073 /* Content/wordClues.json in Resources */,
+				00000000000000000000006D /* packs/charades.json in Resources */,
+				00000000000000000000006E /* packs/pictures.json in Resources */,
+				00000000000000000000006F /* packs/riddles.json in Resources */,
+				000000000000000000000070 /* packs/trivia.json in Resources */,
+				000000000000000000000071 /* packs/twenty.json in Resources */,
+				000000000000000000000072 /* packs/whoAmI.json in Resources */,
+				000000000000000000000073 /* packs/wordClues.json in Resources */,
 				000000000000000000000074 /* Assets.xcassets in Resources */,
 			); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
