@@ -310,17 +310,17 @@
     "bitCount": 2
   },
   {
-    "id": "under-the-weather",
-    "answer": "Under the weather",
+    "id": "i-feel-under-the-weather",
+    "answer": "I feel under the weather",
     "category": "phrases",
-    "hint": "Read the lower word first.",
+    "hint": "Read the lower words first.",
     "layout": "stack",
     "parts": [
       {
-        "text": "WEATHER"
+        "text": "THE WEATHER"
       },
       {
-        "text": "UNDER"
+        "text": "I FEEL"
       }
     ],
     "bitCount": 2

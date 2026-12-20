@@ -234,11 +234,12 @@
   },
   {
     "answer": "Under the weather",
-    "reading": "UNDER under WEATHER",
+    "reading": "ME under the WEATHER",
     "sources": [
       "https://www.funwithkidsinla.com/post/rebus-puzzles-for-kids-with-answers"
     ],
-    "playable": true
+    "playable": false,
+    "note": "ME is not in this answer. Printing UNDER under WEATHER reads as under under the weather. The game uses I feel under the weather instead."
   },
   {
     "answer": "Hitting below the belt",
@@ -1096,8 +1097,7 @@
       "https://anonarcade.com/brain-games/rebus-puzzles/",
       "https://insightscribe.com/rebus-puzzles/"
     ],
-    "playable": false,
-    "note": "Same position idea as under the weather. Kept the shorter saying in the game."
+    "playable": true
   },
   {
     "answer": "One night",
