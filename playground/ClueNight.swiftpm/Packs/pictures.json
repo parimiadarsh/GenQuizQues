@@ -1,506 +1,561 @@
 [
   {
-    "id": "batman",
-    "answer": "Batman",
-    "category": "people",
-    "hint": "A hero of Gotham.",
-    "bitCount": 2,
+    "id": "antique",
+    "answer": "Antique",
+    "category": "everyday",
+    "hint": "Say each picture out loud, in order.",
+    "layout": "join",
     "parts": [
       {
-        "image": "bat"
+        "image": "ant"
       },
       {
-        "text": "MAN"
-      }
-    ]
-  },
-  {
-    "id": "spiderman",
-    "answer": "Spider-Man",
-    "category": "people",
-    "hint": "A hero who climbs walls.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "spider"
+        "image": "eye"
       },
       {
-        "text": "MAN"
+        "image": "key"
       }
-    ]
+    ],
+    "bitCount": 3
   },
   {
-    "id": "cowboy",
-    "answer": "Cowboy",
-    "category": "people",
-    "hint": "He rides a horse.",
-    "bitCount": 2,
+    "id": "belief",
+    "answer": "Belief",
+    "category": "everyday",
+    "hint": "Say the two pictures as sounds.",
+    "layout": "join",
     "parts": [
       {
-        "image": "cow"
+        "image": "bee"
       },
       {
-        "image": "boy"
+        "image": "leaf"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "snowman",
-    "answer": "Snowman",
-    "category": "people",
-    "hint": "Built in winter.",
-    "bitCount": 2,
+    "id": "believe",
+    "answer": "Believe",
+    "category": "everyday",
+    "hint": "The picture starts the word.",
+    "layout": "join",
     "parts": [
       {
-        "image": "snow"
+        "image": "bee"
       },
       {
-        "image": "man"
+        "text": "LIEVE"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "lion-king",
-    "answer": "The Lion King",
-    "category": "movies",
-    "hint": "A cub who must become ruler.",
-    "bitCount": 2,
+    "id": "before",
+    "answer": "Before",
+    "category": "everyday",
+    "hint": "The number is a sound.",
+    "layout": "join",
     "parts": [
       {
-        "image": "lion"
+        "image": "bee"
       },
       {
-        "image": "crown"
+        "text": "4"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "jaws",
-    "answer": "Jaws",
-    "category": "movies",
-    "hint": "A shark thriller.",
-    "bitCount": 1,
+    "id": "i-love-you",
+    "answer": "I love you",
+    "category": "phrases",
+    "hint": "The eye is I, and the heart is love.",
+    "layout": "join",
     "parts": [
       {
-        "image": "shark"
-      }
-    ]
-  },
-  {
-    "id": "up-movie",
-    "answer": "Up",
-    "category": "movies",
-    "hint": "Balloons lifting a house.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "balloons"
+        "image": "eye"
       },
       {
-        "image": "house"
-      }
-    ]
-  },
-  {
-    "id": "home-alone",
-    "answer": "Home Alone",
-    "category": "movies",
-    "hint": "A boy left behind at the holidays.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "house"
+        "image": "heart"
       },
       {
-        "text": "ALONE"
+        "text": "YOU"
       }
-    ]
-  },
-  {
-    "id": "yellow-sub",
-    "answer": "Yellow Submarine",
-    "category": "songs",
-    "hint": "We all live in one.",
-    "bitCount": 1,
-    "parts": [
-      {
-        "image": "submarine"
-      }
-    ]
-  },
-  {
-    "id": "iceland",
-    "answer": "Iceland",
-    "category": "places",
-    "hint": "A cold island country.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "ice"
-      },
-      {
-        "image": "land"
-      }
-    ]
-  },
-  {
-    "id": "hollywood",
-    "answer": "Hollywood",
-    "category": "places",
-    "hint": "The home of many movie studios.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "holly"
-      },
-      {
-        "image": "log"
-      }
-    ]
-  },
-  {
-    "id": "pancake",
-    "answer": "Pancake",
-    "category": "food",
-    "hint": "A flat cake from a pan.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "pan"
-      },
-      {
-        "image": "cake"
-      }
-    ]
-  },
-  {
-    "id": "pineapple",
-    "answer": "Pineapple",
-    "category": "food",
-    "hint": "A tropical fruit with a spiky crown.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "pine"
-      },
-      {
-        "image": "apple"
-      }
-    ]
+    ],
+    "bitCount": 3
   },
   {
     "id": "ice-cream",
     "answer": "Ice cream",
     "category": "food",
-    "hint": "A frozen sweet.",
-    "bitCount": 2,
+    "hint": "Say the picture, then the word.",
+    "layout": "join",
     "parts": [
+      {
+        "image": "eye"
+      },
+      {
+        "text": "SCREAM"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "justice",
+    "answer": "Justice",
+    "category": "everyday",
+    "hint": "The picture is cold.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "JUST"
+      },
       {
         "image": "ice"
-      },
-      {
-        "image": "cream"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "hot-dog",
-    "answer": "Hot dog",
+    "id": "paradise",
+    "answer": "Paradise",
+    "category": "everyday",
+    "hint": "Count what you see, then say it quickly.",
+    "layout": "join",
+    "parts": [
+      {
+        "image": "dice"
+      }
+    ],
+    "bitCount": 1
+  },
+  {
+    "id": "today",
+    "answer": "Today",
+    "category": "everyday",
+    "hint": "The number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "DAY"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "forever",
+    "answer": "Forever",
+    "category": "everyday",
+    "hint": "The number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "4"
+      },
+      {
+        "text": "EVER"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "too-late",
+    "answer": "Too late",
+    "category": "phrases",
+    "hint": "The number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "LATE"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "go-for-it",
+    "answer": "Go for it",
+    "category": "phrases",
+    "hint": "The number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "GO"
+      },
+      {
+        "text": "4"
+      },
+      {
+        "text": "IT"
+      }
+    ],
+    "bitCount": 3
+  },
+  {
+    "id": "copycat",
+    "answer": "Copycat",
+    "category": "everyday",
+    "hint": "The animal finishes the word.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "COPY"
+      },
+      {
+        "image": "cat"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "tennessee",
+    "answer": "Tennessee",
+    "category": "places",
+    "hint": "Count the letters before the last one.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "SSSSSSSSSS"
+      },
+      {
+        "text": "E"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "misunderstood",
+    "answer": "Misunderstood",
+    "category": "everyday",
+    "hint": "Read the lower part first.",
+    "layout": "stack",
+    "parts": [
+      {
+        "text": "STOOD"
+      },
+      {
+        "text": "MIS"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "i-understand",
+    "answer": "I understand",
+    "category": "phrases",
+    "hint": "Read the lower part first.",
+    "layout": "stack",
+    "parts": [
+      {
+        "text": "STAND"
+      },
+      {
+        "text": "I"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "long-underwear",
+    "answer": "Long underwear",
+    "category": "everyday",
+    "hint": "Read the lower word first.",
+    "layout": "stack",
+    "parts": [
+      {
+        "text": "WEAR"
+      },
+      {
+        "text": "LONG"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "under-arrest",
+    "answer": "You're under arrest",
+    "category": "phrases",
+    "hint": "Read the lower words first.",
+    "layout": "stack",
+    "parts": [
+      {
+        "text": "ARREST"
+      },
+      {
+        "text": "YOU'RE"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "water-under-bridge",
+    "answer": "Water under the bridge",
+    "category": "phrases",
+    "hint": "Read what is under the picture.",
+    "layout": "stack",
+    "parts": [
+      {
+        "image": "bridge"
+      },
+      {
+        "text": "WATER"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "i-feel-under-the-weather",
+    "answer": "I feel under the weather",
+    "category": "phrases",
+    "hint": "Read the lower words first.",
+    "layout": "stack",
+    "parts": [
+      {
+        "text": "THE WEATHER"
+      },
+      {
+        "text": "I FEEL"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "too-little-too-late",
+    "answer": "Too little, too late",
+    "category": "phrases",
+    "hint": "Each number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "2"
+      },
+      {
+        "text": "LITTLE"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "LATE"
+      }
+    ],
+    "bitCount": 4
+  },
+  {
+    "id": "mind-over-matter",
+    "answer": "Mind over matter",
+    "category": "phrases",
+    "hint": "Read the top word first.",
+    "layout": "over",
+    "parts": [
+      {
+        "text": "MIND"
+      },
+      {
+        "text": "MATTER"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "man-overboard",
+    "answer": "Man overboard",
+    "category": "phrases",
+    "hint": "Read the top word first.",
+    "layout": "over",
+    "parts": [
+      {
+        "text": "MAN"
+      },
+      {
+        "text": "BOARD"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "head-over-heels",
+    "answer": "Head over heels",
+    "category": "phrases",
+    "hint": "Read the top word first.",
+    "layout": "over",
+    "parts": [
+      {
+        "text": "HEAD"
+      },
+      {
+        "text": "HEELS"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "one-for-all",
+    "answer": "One for all",
+    "category": "phrases",
+    "hint": "The number is a sound.",
+    "layout": "join",
+    "parts": [
+      {
+        "text": "ONE"
+      },
+      {
+        "text": "4"
+      },
+      {
+        "text": "ALL"
+      }
+    ],
+    "bitCount": 3
+  },
+  {
+    "id": "eggs-over-easy",
+    "answer": "Eggs over easy",
     "category": "food",
-    "hint": "A sausage in a bun.",
-    "bitCount": 2,
+    "hint": "Read the picture first.",
+    "layout": "over",
     "parts": [
       {
-        "image": "flame"
+        "image": "eggs"
       },
       {
-        "image": "dog"
+        "text": "EASY"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "watermelon",
-    "answer": "Watermelon",
-    "category": "food",
-    "hint": "A juicy summer fruit.",
-    "bitCount": 2,
+    "id": "work-overtime",
+    "answer": "Work overtime",
+    "category": "phrases",
+    "hint": "Read the top word first.",
+    "layout": "over",
     "parts": [
       {
-        "image": "drop"
+        "text": "WORK"
       },
       {
-        "image": "melon"
+        "text": "TIME"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "cupcake",
-    "answer": "Cupcake",
-    "category": "food",
-    "hint": "A small cake.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "cup"
-      },
-      {
-        "image": "cake"
-      }
-    ]
-  },
-  {
-    "id": "apple-pie",
-    "answer": "Apple pie",
-    "category": "food",
-    "hint": "A baked fruit dessert.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "apple"
-      },
-      {
-        "image": "pie"
-      }
-    ]
-  },
-  {
-    "id": "football",
-    "answer": "Football",
+    "id": "tomorrow",
+    "answer": "Tomorrow",
     "category": "everyday",
-    "hint": "A ball moved with the feet.",
-    "bitCount": 2,
+    "hint": "The number is a sound.",
+    "layout": "join",
     "parts": [
       {
-        "image": "foot"
+        "text": "2"
       },
       {
-        "image": "ball"
+        "text": "MORROW"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "sunglasses",
-    "answer": "Sunglasses",
-    "category": "everyday",
-    "hint": "Shades for a bright day.",
-    "bitCount": 2,
+    "id": "all-over-the-world",
+    "answer": "All over the world",
+    "category": "phrases",
+    "hint": "Read the top word first.",
+    "layout": "over",
     "parts": [
       {
-        "image": "sun"
+        "text": "ALL"
       },
       {
-        "image": "glasses"
+        "text": "WORLD"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "rainbow",
-    "answer": "Rainbow",
-    "category": "everyday",
-    "hint": "Colors after rain.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "rain"
-      },
-      {
-        "image": "bow"
-      }
-    ]
-  },
-  {
-    "id": "doorbell",
-    "answer": "Doorbell",
-    "category": "everyday",
-    "hint": "You ring this at the front door.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "door"
-      },
-      {
-        "image": "bell"
-      }
-    ]
-  },
-  {
-    "id": "toothbrush",
-    "answer": "Toothbrush",
-    "category": "everyday",
-    "hint": "You use this after a meal.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "tooth"
-      },
-      {
-        "image": "brush"
-      }
-    ]
-  },
-  {
-    "id": "bookworm",
-    "answer": "Bookworm",
-    "category": "everyday",
-    "hint": "Someone who reads all the time.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "book"
-      },
-      {
-        "image": "worm"
-      }
-    ]
-  },
-  {
-    "id": "starfish",
-    "answer": "Starfish",
-    "category": "everyday",
-    "hint": "A star-shaped sea animal.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "star"
-      },
-      {
-        "image": "fish"
-      }
-    ]
-  },
-  {
-    "id": "snowball",
-    "answer": "Snowball",
-    "category": "everyday",
-    "hint": "Packed snow for a winter throw.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "snow"
-      },
-      {
-        "image": "ball"
-      }
-    ]
-  },
-  {
-    "id": "firetruck",
-    "answer": "Firetruck",
-    "category": "everyday",
-    "hint": "It races to a fire.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "flame"
-      },
-      {
-        "image": "truck"
-      }
-    ]
-  },
-  {
-    "id": "sunflower",
-    "answer": "Sunflower",
-    "category": "everyday",
-    "hint": "A tall flower that faces the sun.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "sun"
-      },
-      {
-        "image": "flower"
-      }
-    ]
-  },
-  {
-    "id": "butterfly",
-    "answer": "Butterfly",
-    "category": "everyday",
-    "hint": "It has colorful wings.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "butter"
-      },
-      {
-        "image": "fly"
-      }
-    ]
-  },
-  {
-    "id": "honeybee",
-    "answer": "Honeybee",
-    "category": "everyday",
-    "hint": "It makes honey.",
-    "bitCount": 2,
-    "parts": [
-      {
-        "image": "honey"
-      },
-      {
-        "image": "bee"
-      }
-    ]
-  },
-  {
-    "id": "moonlight",
-    "answer": "Moonlight",
-    "category": "everyday",
-    "hint": "Light in the night sky.",
-    "bitCount": 2,
+    "id": "once-in-a-blue-moon",
+    "answer": "Once in a blue moon",
+    "category": "phrases",
+    "hint": "Read the word, then what holds it.",
+    "layout": "inside",
     "parts": [
       {
         "image": "moon"
       },
       {
-        "image": "bulb"
+        "text": "ONCE"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "ladybug",
-    "answer": "Ladybug",
-    "category": "everyday",
-    "hint": "A small spotted beetle.",
-    "bitCount": 2,
+    "id": "one-in-a-million",
+    "answer": "One in a million",
+    "category": "phrases",
+    "hint": "Find the number in the word.",
+    "layout": "inside",
     "parts": [
       {
-        "text": "LADY"
+        "text": "MILLION"
       },
       {
-        "image": "bug"
+        "text": "1"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "doghouse",
-    "answer": "Doghouse",
+    "id": "jack-in-the-box",
+    "answer": "Jack in the box",
     "category": "everyday",
-    "hint": "Where a pup might sleep outside.",
-    "bitCount": 2,
+    "hint": "Read the name, then what holds it.",
+    "layout": "inside",
     "parts": [
       {
-        "image": "dog"
+        "image": "box"
       },
       {
-        "image": "house"
+        "text": "JACK"
       }
-    ]
+    ],
+    "bitCount": 2
   },
   {
-    "id": "handbag",
-    "answer": "Handbag",
-    "category": "everyday",
-    "hint": "A bag carried by hand.",
-    "bitCount": 2,
+    "id": "hole-in-one",
+    "answer": "Hole in one",
+    "category": "phrases",
+    "hint": "Find the number in the word.",
+    "layout": "inside",
+    "parts": [
+      {
+        "text": "HOLE"
+      },
+      {
+        "text": "1"
+      }
+    ],
+    "bitCount": 2
+  },
+  {
+    "id": "hand-in-hand",
+    "answer": "Hand in hand",
+    "category": "phrases",
+    "hint": "Read the word, then the picture holding it.",
+    "layout": "inside",
     "parts": [
       {
         "image": "hand"
       },
       {
-        "image": "bag"
+        "text": "HAND"
       }
-    ]
+    ],
+    "bitCount": 2
   }
 ]

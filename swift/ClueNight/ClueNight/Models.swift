@@ -98,6 +98,7 @@ struct PictureItem: Codable, Identifiable {
     let category: String
     let hint: String
     let bitCount: Int
+    let layout: String?
     let parts: [PicturePart]
 }
 
