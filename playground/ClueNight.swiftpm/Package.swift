@@ -33,7 +33,7 @@ let package = Package(
             name: "AppModule",
             path: ".",
             resources: [
-                .process("Resources")
+                .copy("Resources")
             ]
         )
     ]
