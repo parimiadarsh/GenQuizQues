@@ -15,7 +15,7 @@ let package = Package(
             bundleIdentifier: "com.cluenight.playground",
             displayVersion: "1.0",
             bundleVersion: "1",
-            appIcon: .placeholder(icon: .gameboard),
+            appIcon: .placeholder(icon: .gamepad),
             accentColor: .presetColor(.orange),
             supportedDeviceFamilies: [
                 .pad
