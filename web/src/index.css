@@ -189,7 +189,16 @@ button {
   border-radius: 8px;
   display: grid;
   place-items: center;
+  align-content: center;
+  gap: 10px;
   padding: 18px;
+}
+
+.rebus-reading {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .rebus-dark { background: #050505; color: #f4f7fb; }

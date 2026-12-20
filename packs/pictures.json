@@ -326,20 +326,26 @@
     "bitCount": 2
   },
   {
-    "id": "below-the-belt",
-    "answer": "Hitting below the belt",
+    "id": "too-little-too-late",
+    "answer": "Too little, too late",
     "category": "phrases",
-    "hint": "Read the lower word first.",
-    "layout": "stack",
+    "hint": "Each number is a sound.",
+    "layout": "join",
     "parts": [
       {
-        "text": "BELT"
+        "text": "2"
       },
       {
-        "text": "HITTING"
+        "text": "LITTLE"
+      },
+      {
+        "text": "2"
+      },
+      {
+        "text": "LATE"
       }
     ],
-    "bitCount": 2
+    "bitCount": 4
   },
   {
     "id": "mind-over-matter",
@@ -390,20 +396,23 @@
     "bitCount": 2
   },
   {
-    "id": "once-upon-a-time",
-    "answer": "Once upon a time",
+    "id": "one-for-all",
+    "answer": "One for all",
     "category": "phrases",
-    "hint": "Read the top word first.",
-    "layout": "over",
+    "hint": "The number is a sound.",
+    "layout": "join",
     "parts": [
       {
-        "text": "ONCE"
+        "text": "ONE"
       },
       {
-        "text": "TIME"
+        "text": "4"
+      },
+      {
+        "text": "ALL"
       }
     ],
-    "bitCount": 2
+    "bitCount": 3
   },
   {
     "id": "eggs-over-easy",
@@ -438,17 +447,17 @@
     "bitCount": 2
   },
   {
-    "id": "sleeping-on-the-job",
-    "answer": "Sleeping on the job",
-    "category": "phrases",
-    "hint": "Read the top word first.",
-    "layout": "over",
+    "id": "tomorrow",
+    "answer": "Tomorrow",
+    "category": "everyday",
+    "hint": "The number is a sound.",
+    "layout": "join",
     "parts": [
       {
-        "text": "SLEEPING"
+        "text": "2"
       },
       {
-        "text": "JOB"
+        "text": "MORROW"
       }
     ],
     "bitCount": 2

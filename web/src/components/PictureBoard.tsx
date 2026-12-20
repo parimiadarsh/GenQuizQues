@@ -59,6 +59,7 @@ export function PictureBoard({ id, bitsShown }: Props) {
   }
 
   const stacked = layout === 'stack' || layout === 'over'
+  const reading = layout === 'stack' ? 'Read the bottom line first.' : layout === 'over' ? 'Read the top line first.' : null
 
   return (
     <div className="rebus">
@@ -70,6 +71,7 @@ export function PictureBoard({ id, bitsShown }: Props) {
           </span>
         ))}
       </div>
+      {reading && <p className="rebus-reading">{reading}</p>}
     </div>
   )
 }

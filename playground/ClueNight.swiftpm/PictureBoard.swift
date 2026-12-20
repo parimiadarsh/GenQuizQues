@@ -49,6 +49,8 @@ struct PictureBoard: View {
                 ForEach(Array(parts.enumerated()), id: \.offset) { _, part in
                     partView(part, size: 128, wordSize: 42)
                 }
+                Text(layout == "stack" ? "Read the bottom line first." : "Read the top line first.")
+                    .font(.system(size: 16, weight: .bold))
             }
         } else {
             HStack(spacing: 14) {

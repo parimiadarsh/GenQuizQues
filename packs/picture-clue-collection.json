@@ -175,7 +175,8 @@
       "https://www.funwithkidsinla.com/post/rebus-puzzles-for-kids-with-answers",
       "https://insightscribe.com/rebus-puzzles/"
     ],
-    "playable": true
+    "playable": false,
+    "note": "ONCE over TIME reads as once over time, and the answer uses upon."
   },
   {
     "answer": "Water under the bridge",
@@ -230,7 +231,8 @@
       "https://www.funwithkidsinla.com/post/rebus-puzzles-for-kids-with-answers",
       "https://insightscribe.com/rebus-puzzles/"
     ],
-    "playable": true
+    "playable": false,
+    "note": "SLEEPING over JOB reads as sleeping over the job, and the answer uses on."
   },
   {
     "answer": "Under the weather",
@@ -248,7 +250,8 @@
       "https://anonarcade.com/brain-games/rebus-puzzles/",
       "https://insightscribe.com/rebus-puzzles/"
     ],
-    "playable": true
+    "playable": false,
+    "note": "HITTING under BELT reads as under, and the answer uses below."
   },
   {
     "answer": "Neon lights",
@@ -410,8 +413,7 @@
     "sources": [
       "https://www.youtube.com/watch?v=8hg2umfpa5E"
     ],
-    "playable": false,
-    "note": "Needs a size or count layout beyond join, stack, inside, and over."
+    "playable": true
   },
   {
     "answer": "Drinks are on me",
@@ -883,8 +885,7 @@
     "sources": [
       "https://anonarcade.com/brain-games/rebus-puzzles/"
     ],
-    "playable": false,
-    "note": "Same sound trick as go for it. Kept one of those in the game."
+    "playable": true
   },
   {
     "answer": "Great",
@@ -919,8 +920,7 @@
     "sources": [
       "https://anonarcade.com/brain-games/rebus-puzzles/"
     ],
-    "playable": false,
-    "note": "Letter-and-number shorthand."
+    "playable": true
   },
   {
     "answer": "See you later",
