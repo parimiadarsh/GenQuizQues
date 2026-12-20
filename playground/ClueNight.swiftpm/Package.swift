@@ -18,13 +18,14 @@ let package = Package(
             appIcon: .asset("AppIcon"),
             accentColor: .asset("AccentColor"),
             supportedDeviceFamilies: [
-                .pad
+                .pad,
+                .phone
             ],
             supportedInterfaceOrientations: [
                 .portrait,
                 .landscapeRight,
                 .landscapeLeft,
-                .portraitUpsideDown
+                .portraitUpsideDown(.when(deviceFamilies: [.pad]))
             ]
         )
     ],
@@ -33,8 +34,7 @@ let package = Package(
             name: "AppModule",
             path: ".",
             resources: [
-                .copy("Resources"),
-                .process("Assets.xcassets")
+                .copy("Resources")
             ]
         )
     ]
