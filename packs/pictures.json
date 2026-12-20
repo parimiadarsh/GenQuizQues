@@ -313,14 +313,14 @@
     "id": "under-the-weather",
     "answer": "Under the weather",
     "category": "phrases",
-    "hint": "Someone is under the top word.",
+    "hint": "Read the lower word first.",
     "layout": "stack",
     "parts": [
       {
         "text": "WEATHER"
       },
       {
-        "text": "ME"
+        "text": "UNDER"
       }
     ],
     "bitCount": 2
