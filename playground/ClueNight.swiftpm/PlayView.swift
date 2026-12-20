@@ -9,14 +9,14 @@ struct PlayView: View {
     var body: some View {
         VStack(spacing: 0) {
             HStack(alignment: .top) {
-                Button("End") { store.goHome() }
+                Button("End") { store.finishGame() }
                 Spacer()
                 VStack(spacing: 4) {
                     Text((store.session.gameID?.name ?? "").uppercased())
                         .font(.caption.weight(.semibold))
                         .tracking(2)
                         .foregroundStyle(Color(red: 0.94, green: 0.71, blue: 0.16))
-                    Text("Round \(store.session.roundIndex + 1) of \(store.session.deck.count)")
+                    Text("Clue \(store.session.roundIndex + 1)")
                 }
                 Spacer()
                 Text(scoreLine).font(.headline)
@@ -42,7 +42,6 @@ struct PlayView: View {
                         }
                         if store.session.phase == .clue {
                             Text("This clue is worth \(store.worth) \(store.worth == 1 ? "point" : "points").")
-                            answerForm
                         }
                         if store.session.phase == .answer {
                             VStack(alignment: .leading, spacing: 8) {
@@ -68,6 +67,12 @@ struct PlayView: View {
                 .padding(24)
             }
 
+            if store.session.phase == .clue {
+                answerForm
+                    .padding(.horizontal, 24)
+                    .padding(.bottom, 8)
+            }
+
             playBar
         }
         .onChange(of: store.session.roundIndex) { _, _ in
@@ -90,8 +95,11 @@ struct PlayView: View {
                     set: { guess = $0; missed = false }
                 ))
                     .textFieldStyle(.roundedBorder)
+                    .font(.title3)
+                    .foregroundStyle(Color.black)
                     .textInputAutocapitalization(.never)
                     .autocorrectionDisabled()
+                    .accessibilityIdentifier("answer-input")
                     .onSubmit { check() }
                 Button(speech.listening ? "Stop" : "Speak") {
                     speech.toggle { spoken in
@@ -133,17 +141,13 @@ struct PlayView: View {
                         Button(nextLabel) { store.session.stepsShown += 1 }
                             .buttonStyle(HostButton())
                     }
-                    if store.session.gameID == .pictureClues && store.session.pictureReveal == .bits && store.session.stepsShown < store.totalSteps {
-                        Button("Show whole picture") { store.session.stepsShown = store.totalSteps }
-                            .buttonStyle(HostButton())
-                    }
                     Button("Hint") { store.session.hintShown = true }
                         .buttonStyle(HostButton())
                         .disabled(store.session.hintShown)
                     Button("Show answer") { store.reveal() }.buttonStyle(HostButton())
                     Button("Skip") { store.skip() }.buttonStyle(HostButton())
                 } else {
-                    Button(store.session.roundIndex + 1 >= store.session.deck.count ? "See results" : "Next round") {
+                    Button("Next clue") {
                         store.nextRound()
                     }
                     .buttonStyle(GoldButton())
@@ -157,7 +161,7 @@ struct PlayView: View {
 
     private var nextLabel: String {
         switch store.session.gameID {
-        case .pictureClues: return "Next bit"
+        case .pictureClues: return "Next clue"
         case .dumbCharades: return "Next still"
         default: return "Next clue"
         }

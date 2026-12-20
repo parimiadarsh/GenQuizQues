@@ -1,6 +1,8 @@
 # Clue Night
 
-This repository has three separate apps. They share the same games and the same play rules, and each app has its own folder.
+This repository has three separate apps. They share the same games, the same play rules, and the same clue packs in [`packs/`](packs/). Each app has its own folder.
+
+Clues keep coming until someone taps End. Picture clues show the whole picture. On every platform, players type or speak the answer on the clue screen.
 
 ## Web app
 

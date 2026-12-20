@@ -1,4 +1,4 @@
-import type { GameId, GameInfo, PictureReveal, Session, Side } from './types'
+import type { GameId, GameInfo, Session, Side } from './types'
 
 export const GAMES: GameInfo[] = [
   { id: 'trivia', name: 'Trivia', blurb: 'A category and a question. Type or speak the answer.' },
@@ -7,27 +7,23 @@ export const GAMES: GameInfo[] = [
   { id: 'word-clues', name: 'Word clues', blurb: 'A cryptic line or a blank. Find the hidden word.' },
   { id: 'twenty-questions', name: '20 Questions', blurb: 'Short clues, one after another. Guess whenever you like.' },
   { id: 'dumb-charades', name: 'Dumb charades', blurb: 'Three stills, each clearer than the last. Song or movie.' },
-  { id: 'picture-clues', name: 'Picture clues', blurb: 'A rebus. Read the bits together. Categories stay shuffled.' },
+  { id: 'picture-clues', name: 'Picture clues', blurb: 'A rebus. Read the whole picture. Categories stay shuffled.' },
 ]
-
-export const ROUND_CHOICES = [5, 8, 10] as const
 
 export function gameName(id: GameId): string {
   return GAMES.find((game) => game.id === id)?.name ?? id
 }
 
-export function isProgressive(gameId: GameId, pictureReveal: PictureReveal): boolean {
-  if (gameId === 'picture-clues') return pictureReveal === 'bits'
+export function isProgressive(gameId: GameId): boolean {
   return gameId === 'who-am-i' || gameId === 'twenty-questions' || gameId === 'dumb-charades'
 }
 
 export function pointsForRound(
   gameId: GameId,
-  pictureReveal: PictureReveal,
   stepsShown: number,
   totalSteps: number,
 ): number {
-  if (!isProgressive(gameId, pictureReveal)) return 1
+  if (!isProgressive(gameId)) return 1
   const shown = Math.max(1, stepsShown)
   const total = Math.max(1, totalSteps)
   if (total <= 3) return Math.max(1, total - shown + 1)
@@ -42,8 +38,8 @@ export function emptySession(): Session {
     teamMode: 'group',
     teamA: 'Sun',
     teamB: 'Moon',
-    rounds: 5,
-    pictureReveal: 'bits',
+    rounds: 0,
+    pictureReveal: 'whole',
     deck: [],
     roundIndex: 0,
     stepsShown: 1,

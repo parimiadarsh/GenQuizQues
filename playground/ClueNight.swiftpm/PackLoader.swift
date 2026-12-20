@@ -1,13 +1,13 @@
 import Foundation
 
 enum PackLoader {
-    static let trivia: [TriviaItem] = load(PackData.trivia)
-    static let riddles: [RiddleItem] = load(PackData.riddles)
-    static let whoAmI: [WhoAmIItem] = load(PackData.whoAmI)
-    static let wordClues: [WordClueItem] = load(PackData.wordClues)
-    static let twenty: [TwentyItem] = load(PackData.twenty)
-    static let charades: [CharadeItem] = load(PackData.charades)
-    static let pictures: [PictureItem] = load(PackData.pictures)
+    static let trivia: [TriviaItem] = loadPack("trivia", fallback: PackData.trivia)
+    static let riddles: [RiddleItem] = loadPack("riddles", fallback: PackData.riddles)
+    static let whoAmI: [WhoAmIItem] = loadPack("whoAmI", fallback: PackData.whoAmI)
+    static let wordClues: [WordClueItem] = loadPack("wordClues", fallback: PackData.wordClues)
+    static let twenty: [TwentyItem] = loadPack("twenty", fallback: PackData.twenty)
+    static let charades: [CharadeItem] = loadPack("charades", fallback: PackData.charades)
+    static let pictures: [PictureItem] = loadPack("pictures", fallback: PackData.pictures)
 
     static func ids(for game: GameID) -> [String] {
         switch game {
@@ -45,14 +45,24 @@ enum PackLoader {
         }
     }
 
-    static func totalSteps(game: GameID, id: String, pictureBits: Bool) -> Int {
+    static func totalSteps(game: GameID, id: String) -> Int {
         switch game {
         case .whoAmI: return whoAmI.first { $0.id == id }?.clues.count ?? 1
         case .twentyQuestions: return twenty.first { $0.id == id }?.clues.count ?? 1
         case .dumbCharades: return 3
-        case .pictureClues: return pictureBits ? (pictures.first { $0.id == id }?.bitCount ?? 1) : 1
         default: return 1
         }
+    }
+
+    private static func loadPack<T: Decodable>(_ name: String, fallback: Data) -> [T] {
+        let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "Packs")
+            ?? Bundle.main.url(forResource: name, withExtension: "json")
+        if let url, let data = try? Data(contentsOf: url),
+           let items = try? JSONDecoder().decode([T].self, from: data),
+           !items.isEmpty {
+            return items
+        }
+        return load(fallback)
     }
 
     private static func load<T: Decodable>(_ data: Data) -> [T] {

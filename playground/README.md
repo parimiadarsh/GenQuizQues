@@ -2,7 +2,7 @@
 
 This folder is only the Swift Playground version. The browser game is in `../web`. The Xcode project is in `../swift`.
 
-Everyone sees the clue, then types or speaks the answer on the same screen. A correct answer scores automatically.
+Everyone sees the clue, then types or speaks the answer on the same screen. A correct answer scores automatically. Clues keep coming until someone taps End. The clue text comes from the shared packs. Swift Playground needs those files inside this package, so `scripts/sync-packs.py` copies `packs/` into `ClueNight.swiftpm/Packs`.
 
 Swift Playground cannot open the Xcode project. It can open `ClueNight.swiftpm`.
 

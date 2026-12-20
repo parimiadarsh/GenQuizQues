@@ -26,10 +26,6 @@ export function packIds(gameId: GameId): string[] {
   }
 }
 
-export function packSize(gameId: GameId): number {
-  return packIds(gameId).length
-}
-
 export {
   CHARADES,
   PICTURES,
