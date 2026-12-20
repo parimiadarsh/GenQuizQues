@@ -40,13 +40,13 @@
 		000000000000000000000110 /* PackLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackLoader.swift; sourceTree = "<group>"; };
 		000000000000000000000111 /* PictureBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureBoard.swift; sourceTree = "<group>"; };
 		000000000000000000000112 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
-		000000000000000000000113 /* charades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/charades.json; sourceTree = "<group>"; };
-		000000000000000000000114 /* pictures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/pictures.json; sourceTree = "<group>"; };
-		000000000000000000000115 /* riddles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/riddles.json; sourceTree = "<group>"; };
-		000000000000000000000116 /* trivia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/trivia.json; sourceTree = "<group>"; };
-		000000000000000000000117 /* twenty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/twenty.json; sourceTree = "<group>"; };
-		000000000000000000000118 /* whoAmI.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/whoAmI.json; sourceTree = "<group>"; };
-		000000000000000000000119 /* wordClues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/wordClues.json; sourceTree = "<group>"; };
+		000000000000000000000113 /* charades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/charades.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000114 /* pictures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/pictures.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000115 /* riddles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/riddles.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000116 /* trivia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/trivia.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000117 /* twenty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/twenty.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000118 /* whoAmI.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/whoAmI.json; sourceTree = SOURCE_ROOT; };
+		000000000000000000000119 /* wordClues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ../../packs/wordClues.json; sourceTree = SOURCE_ROOT; };
 		00000000000000000000011A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
