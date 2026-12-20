@@ -1,13 +1,13 @@
 import Foundation
 
 enum PackLoader {
-    static let trivia: [TriviaItem] = load("trivia")
-    static let riddles: [RiddleItem] = load("riddles")
-    static let whoAmI: [WhoAmIItem] = load("whoAmI")
-    static let wordClues: [WordClueItem] = load("wordClues")
-    static let twenty: [TwentyItem] = load("twenty")
-    static let charades: [CharadeItem] = load("charades")
-    static let pictures: [PictureItem] = load("pictures")
+    static let trivia: [TriviaItem] = load(PackData.trivia)
+    static let riddles: [RiddleItem] = load(PackData.riddles)
+    static let whoAmI: [WhoAmIItem] = load(PackData.whoAmI)
+    static let wordClues: [WordClueItem] = load(PackData.wordClues)
+    static let twenty: [TwentyItem] = load(PackData.twenty)
+    static let charades: [CharadeItem] = load(PackData.charades)
+    static let pictures: [PictureItem] = load(PackData.pictures)
 
     static func ids(for game: GameID) -> [String] {
         switch game {
@@ -55,10 +55,7 @@ enum PackLoader {
         }
     }
 
-    private static func load<T: Decodable>(_ name: String) -> [T] {
-        let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "Resources")
-            ?? Bundle.main.url(forResource: name, withExtension: "json")
-        guard let url, let data = try? Data(contentsOf: url) else { return [] }
-        return (try? JSONDecoder().decode([T].self, from: data)) ?? []
+    private static func load<T: Decodable>(_ data: Data) -> [T] {
+        (try? JSONDecoder().decode([T].self, from: data)) ?? []
     }
 }
