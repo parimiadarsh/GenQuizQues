@@ -217,12 +217,9 @@
     "id": "tennessee",
     "answer": "Tennessee",
     "category": "places",
-    "hint": "Count the middle letters.",
+    "hint": "Count the letters before the last one.",
     "layout": "join",
     "parts": [
-      {
-        "text": "10"
-      },
       {
         "text": "SSSSSSSSSS"
       },
@@ -230,7 +227,7 @@
         "text": "E"
       }
     ],
-    "bitCount": 3
+    "bitCount": 2
   },
   {
     "id": "misunderstood",
