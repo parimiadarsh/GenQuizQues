@@ -72,12 +72,18 @@ export type CharadeItem = {
   hint: string
 }
 
+export type PicturePart = {
+  image?: string
+  text?: string
+}
+
 export type PictureItem = {
   id: string
   answer: string
   category: PictureCategory
   hint: string
   bitCount: number
+  parts: PicturePart[]
 }
 
 export type Session = {

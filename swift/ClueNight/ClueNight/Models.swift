@@ -87,12 +87,18 @@ struct CharadeItem: Codable, Identifiable {
     let hint: String
 }
 
+struct PicturePart: Codable {
+    let image: String?
+    let text: String?
+}
+
 struct PictureItem: Codable, Identifiable {
     let id: String
     let answer: String
     let category: String
     let hint: String
     let bitCount: Int
+    let parts: [PicturePart]
 }
 
 struct Scores: Codable, Equatable {

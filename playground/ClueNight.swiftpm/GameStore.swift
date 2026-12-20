@@ -11,7 +11,13 @@ final class GameStore: ObservableObject {
     init() {
         if let data = UserDefaults.standard.data(forKey: key),
            let saved = try? JSONDecoder().decode(Session.self, from: data) {
-            session = saved
+            let known = Set(PackLoader.pictures.map(\.id))
+            if saved.gameID == .pictureClues && saved.deck.contains(where: { !known.contains($0) }) {
+                session = Session()
+                UserDefaults.standard.removeObject(forKey: key)
+            } else {
+                session = saved
+            }
         }
     }
 
