@@ -207,6 +207,29 @@ button {
 .rebus-icon { width: 110px; height: 130px; }
 .rebus-icon.wide { width: 150px; height: 80px; }
 
+.rebus-piece {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.rebus-pic {
+  width: min(28vw, 148px);
+  height: min(28vw, 148px);
+  display: inline-flex;
+}
+
+.rebus-pic svg {
+  width: 100%;
+  height: 100%;
+}
+
+.rebus-plus {
+  font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  line-height: 1;
+}
+
 .rebus-o, .rebus-word, .moon-word, .excuse, .ready, .school-stack, .trail-stack, .aid, .burn-col {
   font-family: Impact, Haettenschweiler, "Arial Black", sans-serif;
   font-weight: 800;

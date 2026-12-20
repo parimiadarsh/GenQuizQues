@@ -4,12 +4,19 @@ import { AnswerForm } from './components/AnswerForm'
 import { ClueView } from './components/ClueView'
 import { packIds, packSize } from './data/catalog'
 import { emptySession, GAMES, gameName, isProgressive, pointsForRound, ROUND_CHOICES, shuffle, sideLabel } from './games'
-import { answerFor, hintFor, totalSteps } from './lookup'
+import { answerFor, hintFor, pictureItem, totalSteps } from './lookup'
 import { clearSession, loadSession, saveSession } from './session'
 import type { GameId, Session, Side } from './types'
 
 export default function App() {
-  const [session, setSession] = useState<Session>(() => loadSession())
+  const [session, setSession] = useState<Session>(() => {
+    const saved = loadSession()
+    if (saved.gameId === 'picture-clues' && saved.deck.some((id) => !pictureItem(id))) {
+      clearSession()
+      return emptySession()
+    }
+    return saved
+  })
   const [guess, setGuess] = useState('')
   const [miss, setMiss] = useState(false)
 
