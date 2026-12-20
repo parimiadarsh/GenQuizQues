@@ -1,0 +1,107 @@
+[
+  {
+    "name": "bee",
+    "source": "https://commons.wikimedia.org/wiki/File:Twemoji_1f41d.svg",
+    "license": "CC BY 4.0",
+    "author": "Twitter / Twemoji",
+    "attribution": "Bee icon from Twemoji, CC BY 4.0"
+  },
+  {
+    "name": "ant",
+    "source": "https://commons.wikimedia.org/wiki/File:Twemoji_1f41c.svg",
+    "license": "CC BY 4.0",
+    "author": "Twitter / Twemoji",
+    "attribution": "Ant icon from Twemoji, CC BY 4.0"
+  },
+  {
+    "name": "box",
+    "source": "https://commons.wikimedia.org/wiki/File:Twemoji_1f4e6.svg",
+    "license": "CC BY 4.0",
+    "author": "Twitter / Twemoji",
+    "attribution": "Package icon from Twemoji, CC BY 4.0"
+  },
+  {
+    "name": "bridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Twemoji_1f309.svg",
+    "license": "CC BY 4.0",
+    "author": "Twitter / Twemoji",
+    "attribution": "Bridge at night icon from Twemoji, CC BY 4.0"
+  },
+  {
+    "name": "cat",
+    "source": "https://commons.wikimedia.org/wiki/File:Twemoji_1f431.svg",
+    "license": "CC BY 4.0",
+    "author": "Twitter / Twemoji",
+    "attribution": "Cat face icon from Twemoji, CC BY 4.0"
+  },
+  {
+    "name": "eye",
+    "source": "https://commons.wikimedia.org/wiki/File:Eye_-_The_Noun_Project.svg",
+    "license": "CC0",
+    "author": "The Noun Project",
+    "attribution": "Eye icon, CC0"
+  },
+  {
+    "name": "heart",
+    "source": "https://commons.wikimedia.org/wiki/File:Heart_-_The_Noun_Project.svg",
+    "license": "CC0",
+    "author": "The Noun Project",
+    "attribution": "Heart icon, CC0"
+  },
+  {
+    "name": "key",
+    "source": "https://commons.wikimedia.org/wiki/File:Key.svg",
+    "license": "Public domain",
+    "author": "Wikimedia Commons contributor",
+    "attribution": "Key icon, public domain"
+  },
+  {
+    "name": "dice",
+    "source": "https://commons.wikimedia.org/wiki/File:Dice.svg",
+    "license": "Public domain",
+    "author": "Wikimedia Commons contributor",
+    "attribution": "Dice icon, public domain"
+  },
+  {
+    "name": "sheep",
+    "source": "https://commons.wikimedia.org/wiki/File:Sheep.svg",
+    "license": "CC0",
+    "author": "Wikimedia Commons contributor",
+    "attribution": "Sheep icon, CC0"
+  },
+  {
+    "name": "leaf",
+    "source": "https://commons.wikimedia.org/wiki/File:Leaf.svg",
+    "license": "CC BY 3.0",
+    "author": "Tael",
+    "attribution": "Leaf icon by Tael, CC BY 3.0"
+  },
+  {
+    "name": "ice",
+    "source": "original drawing already in this project",
+    "license": "original drawing",
+    "author": "Clue Night",
+    "attribution": "Original ice-cube drawing"
+  },
+  {
+    "name": "hand",
+    "source": "original drawing already in this project",
+    "license": "original drawing",
+    "author": "Clue Night",
+    "attribution": "Original hand drawing"
+  },
+  {
+    "name": "eggs",
+    "source": "original drawing",
+    "license": "original drawing",
+    "author": "Clue Night",
+    "attribution": "Original fried-egg drawing"
+  },
+  {
+    "name": "moon",
+    "source": "original drawing",
+    "license": "original drawing",
+    "author": "Clue Night",
+    "attribution": "Original blue-moon drawing"
+  }
+]

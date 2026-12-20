@@ -16,6 +16,8 @@ export type PictureCategory =
   | 'food'
   | 'everyday'
 
+export type PictureLayout = 'join' | 'stack' | 'inside' | 'over'
+
 export type TeamMode = 'group' | 'teams'
 export type PictureReveal = 'whole' | 'bits'
 export type Screen = 'home' | 'setup' | 'play' | 'results'
@@ -83,6 +85,7 @@ export type PictureItem = {
   category: PictureCategory
   hint: string
   bitCount: number
+  layout: PictureLayout
   parts: PicturePart[]
 }
 
