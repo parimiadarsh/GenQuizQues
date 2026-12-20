@@ -1,26 +1,21 @@
 # Clue Night
 
-A shared-screen party game. The host picks a clue game, the room answers out loud, and the host marks the score.
+This repository has two separate apps. They share the same games, and they do not share a project folder.
 
-## Games
+## Web app
 
-- Trivia
-- Riddles
-- Who am I
-- Word clues
-- 20 Questions
-- Dumb charades
-- Picture clues
+Folder: [`web/`](web/)
 
-Picture clues are tagged by category in the pack, then shuffled together and dealt at random.
-
-## Run
+The shared-screen browser game. Open that folder to install, run, or build it.
 
 ```bash
+cd web
 npm install
 npm run dev
 ```
 
-```bash
-npm run build
-```
+## Swift iPad app
+
+Folder: [`swift/`](swift/)
+
+The native SwiftUI Xcode project. Open `swift/ClueNight/ClueNight.xcodeproj` in Xcode. Install steps are in [`swift/INSTALL.md`](swift/INSTALL.md).

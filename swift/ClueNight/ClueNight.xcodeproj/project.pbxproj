@@ -1,0 +1,196 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000064 /* CharadeStill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010A /* CharadeStill.swift */; };
+		000000000000000000000065 /* ClueNightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* ClueNightApp.swift */; };
+		000000000000000000000066 /* ClueStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010C /* ClueStage.swift */; };
+		000000000000000000000067 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010D /* ContentView.swift */; };
+		000000000000000000000068 /* GameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010E /* GameStore.swift */; };
+		000000000000000000000069 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010F /* Models.swift */; };
+		00000000000000000000006A /* PackLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000110 /* PackLoader.swift */; };
+		00000000000000000000006B /* PictureBoard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000111 /* PictureBoard.swift */; };
+		00000000000000000000006C /* PlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000112 /* PlayView.swift */; };
+		00000000000000000000006D /* Content/charades.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000113 /* Content/charades.json */; };
+		00000000000000000000006E /* Content/pictures.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000114 /* Content/pictures.json */; };
+		00000000000000000000006F /* Content/riddles.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000115 /* Content/riddles.json */; };
+		000000000000000000000070 /* Content/trivia.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000116 /* Content/trivia.json */; };
+		000000000000000000000071 /* Content/twenty.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000117 /* Content/twenty.json */; };
+		000000000000000000000072 /* Content/whoAmI.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000118 /* Content/whoAmI.json */; };
+		000000000000000000000073 /* Content/wordClues.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000119 /* Content/wordClues.json */; };
+		000000000000000000000074 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* ClueNight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClueNight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000010A /* CharadeStill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharadeStill.swift; sourceTree = "<group>"; };
+		00000000000000000000010B /* ClueNightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClueNightApp.swift; sourceTree = "<group>"; };
+		00000000000000000000010C /* ClueStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClueStage.swift; sourceTree = "<group>"; };
+		00000000000000000000010D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		00000000000000000000010E /* GameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStore.swift; sourceTree = "<group>"; };
+		00000000000000000000010F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		000000000000000000000110 /* PackLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackLoader.swift; sourceTree = "<group>"; };
+		000000000000000000000111 /* PictureBoard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PictureBoard.swift; sourceTree = "<group>"; };
+		000000000000000000000112 /* PlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayView.swift; sourceTree = "<group>"; };
+		000000000000000000000113 /* charades.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/charades.json; sourceTree = "<group>"; };
+		000000000000000000000114 /* pictures.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/pictures.json; sourceTree = "<group>"; };
+		000000000000000000000115 /* riddles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/riddles.json; sourceTree = "<group>"; };
+		000000000000000000000116 /* trivia.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/trivia.json; sourceTree = "<group>"; };
+		000000000000000000000117 /* twenty.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/twenty.json; sourceTree = "<group>"; };
+		000000000000000000000118 /* whoAmI.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/whoAmI.json; sourceTree = "<group>"; };
+		000000000000000000000119 /* wordClues.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Content/wordClues.json; sourceTree = "<group>"; };
+		00000000000000000000011A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000201 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000020 = {isa = PBXGroup; children = (000000000000000000000021 /* ClueNight */, 000000000000000000000022 /* Products */); sourceTree = "<group>"; };
+		000000000000000000000021 /* ClueNight */ = {isa = PBXGroup; children = (
+				00000000000000000000010A /* CharadeStill.swift */,
+				00000000000000000000010B /* ClueNightApp.swift */,
+				00000000000000000000010C /* ClueStage.swift */,
+				00000000000000000000010D /* ContentView.swift */,
+				00000000000000000000010E /* GameStore.swift */,
+				00000000000000000000010F /* Models.swift */,
+				000000000000000000000110 /* PackLoader.swift */,
+				000000000000000000000111 /* PictureBoard.swift */,
+				000000000000000000000112 /* PlayView.swift */,
+				000000000000000000000113 /* charades.json */,
+				000000000000000000000114 /* pictures.json */,
+				000000000000000000000115 /* riddles.json */,
+				000000000000000000000116 /* trivia.json */,
+				000000000000000000000117 /* twenty.json */,
+				000000000000000000000118 /* whoAmI.json */,
+				000000000000000000000119 /* wordClues.json */,
+				00000000000000000000011A /* Assets.xcassets */,
+			); path = ClueNight; sourceTree = "<group>"; };
+		000000000000000000000022 /* Products */ = {isa = PBXGroup; children = (000000000000000000000001 /* ClueNight.app */); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000030 /* ClueNight */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000040 /* Build configuration list for PBXNativeTarget "ClueNight" */;
+			buildPhases = (
+				000000000000000000000202 /* Sources */,
+				000000000000000000000201 /* Frameworks */,
+				000000000000000000000203 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = ClueNight;
+			productName = ClueNight;
+			productReference = 000000000000000000000001 /* ClueNight.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000050 /* Project object */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = { 000000000000000000000030 = { CreatedOnToolsVersion = 15.0; }; }; };
+			buildConfigurationList = 000000000000000000000041 /* Build configuration list for PBXProject "ClueNight" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 000000000000000000000020;
+			productRefGroup = 000000000000000000000022 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000030 /* ClueNight */);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000203 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				00000000000000000000006D /* Content/charades.json in Resources */,
+				00000000000000000000006E /* Content/pictures.json in Resources */,
+				00000000000000000000006F /* Content/riddles.json in Resources */,
+				000000000000000000000070 /* Content/trivia.json in Resources */,
+				000000000000000000000071 /* Content/twenty.json in Resources */,
+				000000000000000000000072 /* Content/whoAmI.json in Resources */,
+				000000000000000000000073 /* Content/wordClues.json in Resources */,
+				000000000000000000000074 /* Assets.xcassets in Resources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000202 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				000000000000000000000064 /* CharadeStill.swift in Sources */,
+				000000000000000000000065 /* ClueNightApp.swift in Sources */,
+				000000000000000000000066 /* ClueStage.swift in Sources */,
+				000000000000000000000067 /* ContentView.swift in Sources */,
+				000000000000000000000068 /* GameStore.swift in Sources */,
+				000000000000000000000069 /* Models.swift in Sources */,
+				00000000000000000000006A /* PackLoader.swift in Sources */,
+				00000000000000000000006B /* PictureBoard.swift in Sources */,
+				00000000000000000000006C /* PlayView.swift in Sources */,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000060 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_DYNAMIC_NO_PIC = NO; IPHONEOS_DEPLOYMENT_TARGET = 17.0; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		000000000000000000000061 /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		000000000000000000000062 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clue Night";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cluenight.ipad;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			}; name = Debug; };
+		000000000000000000000063 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Clue Night";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cluenight.ipad;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000040 /* Build configuration list for PBXNativeTarget "ClueNight" */ = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000062 /* Debug */, 000000000000000000000063 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		000000000000000000000041 /* Build configuration list for PBXProject "ClueNight" */ = {isa = XCConfigurationList; buildConfigurations = (000000000000000000000060 /* Debug */, 000000000000000000000061 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000050 /* Project object */;
+}
