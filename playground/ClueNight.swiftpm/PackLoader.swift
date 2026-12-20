@@ -56,8 +56,8 @@ enum PackLoader {
     }
 
     private static func load<T: Decodable>(_ name: String) -> [T] {
-        let url = Bundle.module.url(forResource: name, withExtension: "json", subdirectory: "Resources")
-            ?? Bundle.module.url(forResource: name, withExtension: "json")
+        let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: "Resources")
+            ?? Bundle.main.url(forResource: name, withExtension: "json")
         guard let url, let data = try? Data(contentsOf: url) else { return [] }
         return (try? JSONDecoder().decode([T].self, from: data)) ?? []
     }
