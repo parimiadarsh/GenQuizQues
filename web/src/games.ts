@@ -1,7 +1,7 @@
 import type { GameId, GameInfo, PictureReveal, Session, Side } from './types'
 
 export const GAMES: GameInfo[] = [
-  { id: 'trivia', name: 'Trivia', blurb: 'A category and a question. Shout the answer.' },
+  { id: 'trivia', name: 'Trivia', blurb: 'A category and a question. Type or speak the answer.' },
   { id: 'riddles', name: 'Riddles', blurb: 'One riddle. Ask for a hint if the room is stuck.' },
   { id: 'who-am-i', name: 'Who am I', blurb: 'Clues appear one at a time. Earlier guesses score more.' },
   { id: 'word-clues', name: 'Word clues', blurb: 'A cryptic line or a blank. Find the hidden word.' },

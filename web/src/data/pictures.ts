@@ -20,7 +20,7 @@ export const PICTURES: PictureItem[] = [
   { id: 'snow-white', answer: 'Snow White', category: 'people', hint: 'A princess and seven dwarfs.', bitCount: 2 },
   { id: 'lion-king', answer: 'The Lion King', category: 'movies', hint: 'A cub who must become ruler.', bitCount: 2 },
   { id: 'jaws', answer: 'Jaws', category: 'movies', hint: 'A shark thriller.', bitCount: 2 },
-  { id: 'up-movie', answer: 'Up', category: 'movies', hint: 'Look toward the sky.', bitCount: 2 },
+  { id: 'up-movie', answer: 'Up', category: 'movies', hint: 'Balloons lifting a house.', bitCount: 2 },
   { id: 'home-alone', answer: 'Home Alone', category: 'movies', hint: 'A boy left behind at the holidays.', bitCount: 2 },
   { id: 'let-it-go', answer: 'Let It Go', category: 'songs', hint: 'A song about releasing the past.', bitCount: 2 },
   { id: 'yellow-sub', answer: 'Yellow Submarine', category: 'songs', hint: 'We all live in one.', bitCount: 2 },
