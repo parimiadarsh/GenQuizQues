@@ -70,7 +70,7 @@
     "id": "i-love-you",
     "answer": "I love you",
     "category": "phrases",
-    "hint": "The last animal is a female sheep.",
+    "hint": "The eye is I, and the heart is love.",
     "layout": "join",
     "parts": [
       {
@@ -80,7 +80,7 @@
         "image": "heart"
       },
       {
-        "image": "sheep"
+        "text": "YOU"
       }
     ],
     "bitCount": 3
