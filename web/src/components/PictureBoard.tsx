@@ -276,9 +276,21 @@ export function PictureBoard({ id, bitsShown }: Props) {
   if (id === 'up-movie') {
     return (
       <Board>
-        <div className="rebus-col">
-          {show(bitsShown, 1) && <span className="rebus-word">UP</span>}
-          {show(bitsShown, 2) && <span className="big-arrow">↑</span>}
+        <div className="up-scene" aria-hidden="true">
+          {show(bitsShown, 1) && (
+            <div className="balloons">
+              <span className="balloon red" />
+              <span className="balloon gold" />
+              <span className="balloon blue" />
+              <span className="balloon green" />
+            </div>
+          )}
+          {show(bitsShown, 2) && (
+            <div className="lifted-house">
+              <span className="roof" />
+              <span className="walls" />
+            </div>
+          )}
         </div>
       </Board>
     )

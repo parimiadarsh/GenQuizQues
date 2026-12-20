@@ -2,7 +2,7 @@
 
 This folder is only the browser app. The Swift iPad project is in `../swift`.
 
-A shared-screen party game. The host picks a clue game, the room answers out loud, and the host marks the score.
+A shared-screen party game. Everyone sees the clue, then types or speaks the answer.
 
 ## Games
 
@@ -15,6 +15,8 @@ A shared-screen party game. The host picks a clue game, the room answers out lou
 - Picture clues
 
 Picture clues are tagged by category in the pack, then shuffled together and dealt at random.
+
+Players answer on the same page as the clue, by typing or speaking. A correct answer scores automatically.
 
 ## Run
 
