@@ -7,6 +7,8 @@
 
 /* Begin PBXBuildFile section */
 		000000000000000000000064 /* CharadeStill.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010A /* CharadeStill.swift */; };
+		000000000000000000000075 /* Answers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011B /* Answers.swift */; };
+		000000000000000000000076 /* SpeechListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000011C /* SpeechListener.swift */; };
 		000000000000000000000065 /* ClueNightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010B /* ClueNightApp.swift */; };
 		000000000000000000000066 /* ClueStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010C /* ClueStage.swift */; };
 		000000000000000000000067 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000010D /* ContentView.swift */; };
@@ -28,6 +30,8 @@
 /* Begin PBXFileReference section */
 		000000000000000000000001 /* ClueNight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClueNight.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		00000000000000000000010A /* CharadeStill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharadeStill.swift; sourceTree = "<group>"; };
+		00000000000000000000011B /* Answers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Answers.swift; sourceTree = "<group>"; };
+		00000000000000000000011C /* SpeechListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechListener.swift; sourceTree = "<group>"; };
 		00000000000000000000010B /* ClueNightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClueNightApp.swift; sourceTree = "<group>"; };
 		00000000000000000000010C /* ClueStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClueStage.swift; sourceTree = "<group>"; };
 		00000000000000000000010D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -54,6 +58,8 @@
 		000000000000000000000020 = {isa = PBXGroup; children = (000000000000000000000021 /* ClueNight */, 000000000000000000000022 /* Products */); sourceTree = "<group>"; };
 		000000000000000000000021 /* ClueNight */ = {isa = PBXGroup; children = (
 				00000000000000000000010A /* CharadeStill.swift */,
+				00000000000000000000011B /* Answers.swift */,
+				00000000000000000000011C /* SpeechListener.swift */,
 				00000000000000000000010B /* ClueNightApp.swift */,
 				00000000000000000000010C /* ClueStage.swift */,
 				00000000000000000000010D /* ContentView.swift */,
@@ -125,6 +131,8 @@
 /* Begin PBXSourcesBuildPhase section */
 		000000000000000000000202 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
 				000000000000000000000064 /* CharadeStill.swift in Sources */,
+				000000000000000000000075 /* Answers.swift in Sources */,
+				000000000000000000000076 /* SpeechListener.swift in Sources */,
 				000000000000000000000065 /* ClueNightApp.swift in Sources */,
 				000000000000000000000066 /* ClueStage.swift in Sources */,
 				000000000000000000000067 /* ContentView.swift in Sources */,
@@ -149,6 +157,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Clue Night";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Clue Night uses the microphone so players can speak an answer.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Clue Night uses speech recognition to check a spoken answer.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -172,6 +182,8 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Clue Night";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Clue Night uses the microphone so players can speak an answer.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Clue Night uses speech recognition to check a spoken answer.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
