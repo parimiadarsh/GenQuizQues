@@ -58,6 +58,14 @@ final class GameStore: ObservableObject {
         session.lastSide = nil
     }
 
+    func submitGuess(_ guess: String) -> Bool {
+        guard session.phase == .clue, let game = session.gameID, let itemID else { return false }
+        let answer = PackLoader.answer(game: game, id: itemID)
+        guard Answers.match(guess, answer) else { return false }
+        award(session.teamMode == .teams ? session.upNext : .group)
+        return true
+    }
+
     func award(_ side: Side) {
         session.scores[side] += worth
         session.lastPoints = worth

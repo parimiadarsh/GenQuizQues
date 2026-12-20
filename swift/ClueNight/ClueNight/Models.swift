@@ -25,7 +25,7 @@ enum GameID: String, Codable, CaseIterable, Identifiable {
 
     var blurb: String {
         switch self {
-        case .trivia: return "A category and a question. Shout the answer."
+        case .trivia: return "A category and a question. Type or speak the answer."
         case .riddles: return "One riddle. Ask for a hint if the room is stuck."
         case .whoAmI: return "Clues appear one at a time. Earlier guesses score more."
         case .wordClues: return "A cryptic line or a blank. Find the hidden word."

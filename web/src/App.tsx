@@ -1,4 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
+import { answersMatch } from './answers'
+import { AnswerForm } from './components/AnswerForm'
 import { ClueView } from './components/ClueView'
 import { packIds, packSize } from './data/catalog'
 import { emptySession, GAMES, gameName, isProgressive, pointsForRound, ROUND_CHOICES, shuffle, sideLabel } from './games'
@@ -8,6 +10,8 @@ import type { GameId, Session, Side } from './types'
 
 export default function App() {
   const [session, setSession] = useState<Session>(() => loadSession())
+  const [guess, setGuess] = useState('')
+  const [miss, setMiss] = useState(false)
 
   useEffect(() => {
     saveSession(session)
@@ -40,12 +44,19 @@ export default function App() {
     setSession((current) => ({ ...current, ...patch }))
   }
 
+  function clearGuess() {
+    setGuess('')
+    setMiss(false)
+  }
+
   function goHome() {
+    clearGuess()
     setSession(emptySession())
     clearSession()
   }
 
   function openSetup(gameId: GameId) {
+    clearGuess()
     setSession({
       ...emptySession(),
       screen: 'setup',
@@ -56,6 +67,7 @@ export default function App() {
 
   function startGame() {
     if (!session.gameId) return
+    clearGuess()
     const ids = shuffle(packIds(session.gameId)).slice(0, session.rounds)
     setSession({
       ...session,
@@ -82,6 +94,17 @@ export default function App() {
     }))
   }
 
+  function submitGuess(value: string) {
+    if (!session.gameId || !itemId || session.phase !== 'clue') return
+    const answer = answerFor(session.gameId, itemId)
+    if (!answersMatch(value, answer)) {
+      setMiss(true)
+      return
+    }
+    setMiss(false)
+    award(session.teamMode === 'teams' ? session.upNext : 'group')
+  }
+
   function reveal() {
     update({ phase: 'answer', lastPoints: 0, lastSide: null })
   }
@@ -91,6 +114,7 @@ export default function App() {
   }
 
   function advanceRound(keepAward: boolean) {
+    clearGuess()
     setSession((current) => {
       const nextIndex = current.roundIndex + 1
       const finished = nextIndex >= current.deck.length
@@ -115,7 +139,7 @@ export default function App() {
         <header className="hero">
           <p className="kicker">Shared-screen party game</p>
           <h1>Clue Night</h1>
-          <p className="lede">Pick a game. The room answers out loud. You reveal the clue and keep score.</p>
+          <p className="lede">Pick a game. Everyone sees the clue, then types or speaks the answer. The score keeps itself.</p>
         </header>
         {canResume && (
           <button className="resume" type="button" onClick={() => update({ screen: 'play' })}>
@@ -219,7 +243,7 @@ export default function App() {
       </header>
 
       {session.teamMode === 'teams' && session.phase === 'clue' && (
-        <p className="turn">{sideLabel(session, session.upNext)} is up. Either team can still answer.</p>
+        <p className="turn">{sideLabel(session, session.upNext)} answers this round.</p>
       )}
 
       <ClueView session={session} itemId={itemId} />
@@ -232,25 +256,33 @@ export default function App() {
         <p className="worth">This clue is worth {worth} {worth === 1 ? 'point' : 'points'}.</p>
       )}
 
+      {session.phase === 'clue' && (
+        <AnswerForm
+          guess={guess}
+          miss={miss}
+          onGuess={(value) => {
+            setGuess(value)
+            setMiss(false)
+          }}
+          onSubmit={submitGuess}
+        />
+      )}
+
       {session.phase === 'answer' && (
         <section className="answer" data-testid="answer-panel">
           <p className="eyebrow">Answer</p>
           <h2 data-testid="answer-text">{answerFor(session.gameId, itemId)}</h2>
-          {session.lastSide && <p>{sideLabel(session, session.lastSide)} scored {session.lastPoints}.</p>}
+          {session.lastSide ? (
+            <p>{sideLabel(session, session.lastSide)} scored {session.lastPoints}.</p>
+          ) : (
+            <p>No points this round.</p>
+          )}
         </section>
       )}
 
-      <footer className="host-bar">
+      <footer className="play-bar">
         {session.phase === 'clue' ? (
           <>
-            {session.teamMode === 'group' ? (
-              <button type="button" className="primary" data-testid="btn-correct" onClick={() => award('group')}>Correct</button>
-            ) : (
-              <>
-                <button type="button" className="primary" data-testid="btn-correct-a" onClick={() => award('a')}>{session.teamA} got it</button>
-                <button type="button" className="primary" data-testid="btn-correct-b" onClick={() => award('b')}>{session.teamB} got it</button>
-              </>
-            )}
             {canAdvance && (
               <button type="button" data-testid="btn-next-clue" onClick={() => update({ stepsShown: session.stepsShown + 1 })}>
                 {session.gameId === 'picture-clues' ? 'Next bit' : session.gameId === 'dumb-charades' ? 'Next still' : 'Next clue'}
@@ -260,7 +292,7 @@ export default function App() {
               <button type="button" data-testid="btn-show-whole" onClick={() => update({ stepsShown: steps })}>Show whole picture</button>
             )}
             <button type="button" data-testid="btn-hint" onClick={() => update({ hintShown: true })} disabled={session.hintShown}>Hint</button>
-            <button type="button" data-testid="btn-reveal" onClick={reveal}>Reveal</button>
+            <button type="button" data-testid="btn-reveal" onClick={reveal}>Show answer</button>
             <button type="button" data-testid="btn-skip" onClick={skip}>Skip</button>
           </>
         ) : (

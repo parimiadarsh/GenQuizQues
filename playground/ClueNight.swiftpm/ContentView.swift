@@ -33,7 +33,7 @@ struct HomeView: View {
                     .foregroundStyle(Color(red: 0.94, green: 0.71, blue: 0.16))
                 Text("Clue Night")
                     .font(.system(size: 52, weight: .semibold, design: .serif))
-                Text("Pick a game. The room answers out loud. You reveal the clue and keep score.")
+                Text("Pick a game. Everyone sees the clue, then types or speaks the answer. The score keeps itself.")
                     .font(.title3)
                     .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.81))
 

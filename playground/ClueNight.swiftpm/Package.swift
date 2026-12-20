@@ -26,6 +26,10 @@ let package = Package(
                 .landscapeRight,
                 .landscapeLeft,
                 .portraitUpsideDown(.when(deviceFamilies: [.pad]))
+            ],
+            capabilities: [
+                .microphone(purposeString: "Clue Night uses the microphone so players can speak an answer."),
+                .speechRecognition(purposeString: "Clue Night uses speech recognition to check a spoken answer.")
             ]
         )
     ],

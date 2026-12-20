@@ -19,3 +19,5 @@ A free Apple ID can install this build from Xcode. It does not go through the Ap
 2. If the app is blocked, trust the Apple ID in Settings, General, VPN & Device Management.
 
 The app keeps its clue packs on the iPad and does not need a network after it is installed.
+
+The first time a player taps Speak, iPadOS asks for microphone and speech recognition permission. Typing still works if those permissions are off.
