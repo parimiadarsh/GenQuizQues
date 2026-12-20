@@ -2,6 +2,9 @@ import SwiftUI
 
 struct PlayView: View {
     @EnvironmentObject private var store: GameStore
+    @StateObject private var speech = SpeechListener()
+    @State private var guess = ""
+    @State private var missed = false
 
     var body: some View {
         VStack(spacing: 0) {
@@ -22,7 +25,7 @@ struct PlayView: View {
             .padding(.top, 16)
 
             if store.session.teamMode == .teams && store.session.phase == .clue {
-                Text("\(store.sideName(store.session.upNext)) is up. Either team can still answer.")
+                Text("\(store.sideName(store.session.upNext)) answers this round.")
                     .padding(.top, 8)
             }
 
@@ -39,6 +42,7 @@ struct PlayView: View {
                         }
                         if store.session.phase == .clue {
                             Text("This clue is worth \(store.worth) \(store.worth == 1 ? "point" : "points").")
+                            answerForm
                         }
                         if store.session.phase == .answer {
                             VStack(alignment: .leading, spacing: 8) {
@@ -50,6 +54,8 @@ struct PlayView: View {
                                     .font(.system(size: 36, weight: .semibold, design: .serif))
                                 if let side = store.session.lastSide {
                                     Text("\(store.sideName(side)) scored \(store.session.lastPoints).")
+                                } else {
+                                    Text("No points this round.")
                                 }
                             }
                             .padding(18)
@@ -62,8 +68,54 @@ struct PlayView: View {
                 .padding(24)
             }
 
-            hostBar
+            playBar
         }
+        .onChange(of: store.session.roundIndex) { _, _ in
+            resetGuess()
+        }
+        .onChange(of: store.session.screen) { _, _ in
+            resetGuess()
+        }
+        .onDisappear {
+            speech.stop()
+        }
+    }
+
+    private var answerForm: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Type or speak the answer").font(.headline)
+            HStack(spacing: 10) {
+                TextField("Your answer", text: Binding(
+                    get: { guess },
+                    set: { guess = $0; missed = false }
+                ))
+                    .textFieldStyle(.roundedBorder)
+                    .textInputAutocapitalization(.never)
+                    .autocorrectionDisabled()
+                    .onSubmit { check() }
+                Button(speech.listening ? "Stop" : "Speak") {
+                    speech.toggle { spoken in
+                        guess = spoken
+                        check(spoken)
+                    }
+                }
+                .buttonStyle(HostButton())
+                Button("Check") { check() }
+                    .buttonStyle(GoldButton())
+            }
+            if !speech.note.isEmpty {
+                Text(speech.note)
+                    .foregroundStyle(Color(red: 0.95, green: 0.90, blue: 0.81))
+            }
+            if missed {
+                Text("Not yet. Try again, ask for a hint, or show the answer.")
+                    .foregroundStyle(Color(red: 0.94, green: 0.71, blue: 0.16))
+            }
+        }
+        .padding(18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(red: 0.16, green: 0.13, blue: 0.09))
+        .clipShape(RoundedRectangle(cornerRadius: 18))
     }
 
     private var scoreLine: String {
@@ -73,16 +125,10 @@ struct PlayView: View {
         return "Score \(store.session.scores.group)"
     }
 
-    private var hostBar: some View {
+    private var playBar: some View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 10) {
                 if store.session.phase == .clue {
-                    if store.session.teamMode == .group {
-                        Button("Correct") { store.award(.group) }.buttonStyle(GoldButton())
-                    } else {
-                        Button("\(store.session.teamA) got it") { store.award(.a) }.buttonStyle(GoldButton())
-                        Button("\(store.session.teamB) got it") { store.award(.b) }.buttonStyle(GoldButton())
-                    }
                     if store.canAdvance {
                         Button(nextLabel) { store.session.stepsShown += 1 }
                             .buttonStyle(HostButton())
@@ -94,7 +140,7 @@ struct PlayView: View {
                     Button("Hint") { store.session.hintShown = true }
                         .buttonStyle(HostButton())
                         .disabled(store.session.hintShown)
-                    Button("Reveal") { store.reveal() }.buttonStyle(HostButton())
+                    Button("Show answer") { store.reveal() }.buttonStyle(HostButton())
                     Button("Skip") { store.skip() }.buttonStyle(HostButton())
                 } else {
                     Button(store.session.roundIndex + 1 >= store.session.deck.count ? "See results" : "Next round") {
@@ -115,6 +161,23 @@ struct PlayView: View {
         case .dumbCharades: return "Next still"
         default: return "Next clue"
         }
+    }
+
+    private func check(_ value: String? = nil) {
+        let text = value ?? guess
+        if store.submitGuess(text) {
+            missed = false
+            speech.stop()
+        } else {
+            missed = true
+        }
+    }
+
+    private func resetGuess() {
+        guess = ""
+        missed = false
+        speech.stop()
+        speech.note = ""
     }
 }
 

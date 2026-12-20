@@ -2,6 +2,8 @@
 
 This folder is only the Swift Playground version. The browser game is in `../web`. The Xcode project is in `../swift`.
 
+Everyone sees the clue, then types or speaks the answer on the same screen. A correct answer scores automatically.
+
 Swift Playground cannot open the Xcode project. It can open `ClueNight.swiftpm`.
 
 ## Run it on the iPad

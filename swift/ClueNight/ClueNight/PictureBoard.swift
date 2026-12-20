@@ -123,7 +123,21 @@ struct PictureBoard: View {
         case "jaws":
             words(bitsShown, "JAW", "S")
         case "up-movie":
-            VStack { if bitsShown >= 1 { Text("UP").font(word) }; if bitsShown >= 2 { Text("↑").font(.system(size: 64, weight: .black)) } }
+            VStack(spacing: 18) {
+                if bitsShown >= 1 {
+                    HStack(alignment: .bottom, spacing: 12) {
+                        balloon(Color(red: 0.91, green: 0.36, blue: 0.30), height: 52)
+                        balloon(Color(red: 0.94, green: 0.71, blue: 0.16), height: 58)
+                        balloon(Color(red: 0.36, green: 0.55, blue: 0.94), height: 52)
+                        balloon(Color(red: 0.25, green: 0.62, blue: 0.42), height: 48)
+                    }
+                }
+                if bitsShown >= 2 {
+                    Image(systemName: "house.fill")
+                        .font(.system(size: 54))
+                        .padding(.top, 18)
+                }
+            }
         case "home-alone":
             pair(bitsShown >= 1, bitsShown >= 2, left: { Image(systemName: "house.fill").font(.system(size: 54)) }, right: "ALONE")
         case "let-it-go":
@@ -162,6 +176,17 @@ struct PictureBoard: View {
     }
 
     private var word: Font { .system(size: 42, weight: .black) }
+
+    private func balloon(_ color: Color, height: CGFloat) -> some View {
+        VStack(spacing: 0) {
+            Ellipse()
+                .fill(color)
+                .frame(width: 42, height: height)
+            Rectangle()
+                .fill(Color.black)
+                .frame(width: 2, height: 28)
+        }
+    }
 
     private var burnColumn: some View {
         VStack(spacing: 0) {

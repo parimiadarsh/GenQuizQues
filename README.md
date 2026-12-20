@@ -1,6 +1,6 @@
 # Clue Night
 
-This repository has three separate apps. They share the same games, and each app has its own folder.
+This repository has three separate apps. They share the same games and the same play rules, and each app has its own folder.
 
 ## Web app
 
