@@ -32,10 +32,7 @@ let package = Package(
     targets: [
         .executableTarget(
             name: "AppModule",
-            path: ".",
-            resources: [
-                .copy("Resources")
-            ]
+            path: "."
         )
     ]
 )
