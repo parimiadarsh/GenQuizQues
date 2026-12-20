@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
-      <path d="M28 46h64v124H28a8 8 0 0 1-8-8V54a8 8 0 0 1 8-8z" fill="#b5523a" stroke="#1c140c" stroke-width="5"/>
-      <path d="M108 46h64a8 8 0 0 1 8 8v108a8 8 0 0 1-8 8h-64z" fill="#c45c42" stroke="#1c140c" stroke-width="5"/>
-      <path d="M100 46v124" stroke="#1c140c" stroke-width="5"/>
-      <path d="M42 70h36M42 88h36M122 70h36M122 88h36" stroke="#f4e2c4" stroke-width="4"/>
-    </svg>
+  <path d="M28 52 h64 c8 0 12 6 12 14 v92 c-16-8-36-8-52 0 H28 z" fill="#f7f1e4" stroke="#1c140c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M172 52 h-64 c-8 0-12 6-12 14 v92 c16-8 36-8 52 0 h24 z" fill="#fffdf8" stroke="#1c140c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M104 66 v92" stroke="#1c140c" stroke-width="5"/>
+  <path d="M44 78 h40 M44 96 h40 M44 114 h32" stroke="#c4b49a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M116 78 h40 M116 96 h40 M124 114 h32" stroke="#c4b49a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M28 52 v106 M172 52 v106" stroke="#8d3b32" stroke-width="8" stroke-linecap="round"/>
+</svg>

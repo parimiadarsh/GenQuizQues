@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
-      <rect x="86" y="96" width="12" height="70" fill="#8a5a32" stroke="#1c140c" stroke-width="4"/>
-      <rect x="48" y="48" width="104" height="56" rx="4" fill="#f4e2c4" stroke="#1c140c" stroke-width="5"/>
-      <text x="100" y="86" text-anchor="middle" font-family="Arial Black, sans-serif" font-size="28" fill="#1c140c">LAND</text>
-    </svg>
+  <path d="M16 118 L58 62 L86 98 L118 48 L184 118 Z" fill="#8aa0b4" stroke="#1c140c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M118 48 L138 78 L104 78 Z" fill="#f4efe4" stroke="#1c140c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M58 62 L74 86 L44 86 Z" fill="#e7eef4" stroke="#1c140c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M12 118 C40 104 68 128 98 112 C128 96 156 124 188 108 V156 C150 168 112 150 78 164 C48 176 24 160 12 168 Z" fill="#5aa34a" stroke="#1c140c" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M12 156 C46 146 78 166 112 154 C144 144 168 160 188 150 V186 H12 Z" fill="#8a5a32" stroke="#1c140c" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M28 172 H60 M86 178 H118 M142 170 H174" stroke="#6a4424" stroke-width="4" stroke-linecap="round"/>
+</svg>
