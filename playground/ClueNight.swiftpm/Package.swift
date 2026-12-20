@@ -10,13 +10,13 @@ let package = Package(
     ],
     products: [
         .iOSApplication(
-            name: "Clue Night",
+            name: "ClueNight",
             targets: ["AppModule"],
             bundleIdentifier: "com.cluenight.playground",
             displayVersion: "1.0",
             bundleVersion: "1",
-            appIcon: .placeholder(icon: .gamepad),
-            accentColor: .presetColor(.orange),
+            appIcon: .asset("AppIcon"),
+            accentColor: .asset("AccentColor"),
             supportedDeviceFamilies: [
                 .pad
             ],
@@ -33,7 +33,8 @@ let package = Package(
             name: "AppModule",
             path: ".",
             resources: [
-                .copy("Resources")
+                .copy("Resources"),
+                .process("Assets.xcassets")
             ]
         )
     ]
